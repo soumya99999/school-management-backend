@@ -10,7 +10,9 @@ const { testConnection } = require('./config/database');
 const app = express();
 
 // Middleware
-app.use(cors());
+app.use(cors({
+    origin: 'https://school-management-backend-production-ba3f.up.railway.app/'
+}));
 app.use(bodyParser.json());
 app.use(bodyParser.urlencoded({ extended: true }));
 
